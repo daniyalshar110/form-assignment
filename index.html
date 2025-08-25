@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title>
+</head>
+<body>
+    <h2 style="text-align:center;">APPLICATION FORM</h2>
+    <p style="text-align:center;">
+        Thank you for your interest in working with us. Please check below for available job opportunities that meet your criteria and send your application by filling out the Job Application Form.
+    </p>
+
+    <form style="width: 400px; margin: auto;">
+        <label><b>* Full Name:</b></label><br>
+        <input type="text" name="fullname" placeholder="Enter your name" value="daniyal shar"><br><br>
+
+        <label><b>* Email:</b></label><br>
+        <input type="email" name="email" placeholder="Enter your Email"><br><br>
+
+        <label><b>* Age:</b></label><br>
+        <input type="text" name="age" placeholder="Age"><br><br>
+
+        <label>Which option best describes your current role?</label><br>
+        <select name="role">
+            <option>Student</option>
+            <option>Intern</option>
+            <option>Junior Developer</option>
+            <option>Senior Developer</option>
+            <option>Other</option>
+        </select><br><br>
+
+
+        <label>Which position would you like to apply for?</label><br>
+        <select name="position">
+            <option>Select an option</option>
+            <option>Frontend Developer</option>
+            <option>Backend Developer</option>
+            <option>Full Stack Developer</option>
+            <option>Mobile App Developer</option>
+            <option>Other</option>
+        </select><br><br>
+
+        <label>Which programming languages do you know?</label><br>
+        <input type="checkbox" name="language" value="Java"> Java<br>
+        <input type="checkbox" name="language" value="Python" checked> Python<br>
+        <input type="checkbox" name="language" value="JavaScript"> JavaScript<br>
+        <input type="checkbox" name="language" value="C++"> C++<br>
+        <input type="checkbox" name="language" value="Swift"> Swift<br>
+        <input type="checkbox" name="language" value="Ruby"> Ruby<br>
+        <input type="checkbox" name="language" value=".NET"> .NET<br><br>
+
+        <label>Any Comments?</label><br>
+        <textarea name="comments" rows="4" cols="40" placeholder="Enter your comment here..."></textarea><br><br>
+
+        <input type="submit" value="Submit Application">
+    </form>
+</body>
+</html>
